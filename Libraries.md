@@ -1,5 +1,3 @@
-# Libraries
-
 There exists helper libraries that will help you consume An API of Ice And Fire in a specific programming language.
 
 ## Elixir
