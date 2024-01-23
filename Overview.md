@@ -23,7 +23,9 @@ You specify which page you want to access with the `?page` parameter, if you don
 
 Let's make a request for the first page of characters with a page size of 10. Since we're only interested in the pagination information we provide the -I parameter to say that we only care about the headers.
 
-`$ curl -I "https://www.anapioficeandfire.com/api/characters?page=1&pageSize=10"`
+```
+$ curl -I "https://www.anapioficeandfire.com/api/characters?page=1&pageSize=10"
+```
 
 **Here's the link header in the response:**
 ```
@@ -56,4 +58,6 @@ Custom media types are used in An API of Ice And Fire to let consumers choose wh
 **Important:** If a version is not specified in the request the default version will be used. The default version may change in the future and can thus break the consumer's application. Make sure to always request a specific version in the `Accept` header as shown in the example below.
 
 ### You specify a version like so:
-`application/vnd.anapioficeandfire+json; version=1`
+```
+application/vnd.anapioficeandfire+json; version=1
+```
