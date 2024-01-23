@@ -82,6 +82,45 @@ $ curl "https://www.anapioficeandfire.com/api/books"
 ]
 ```
 
+### Filtering books
+You can also include filter parameters in your request to the books endpoint by including parameters in the query string.
+| Parameter       | Type   | Result |
+| --------------- | ------ | -------|
+| name            | string | Books with the given name are included in the response |
+| fromReleaseDate | date   | Books that were released after, or on, the given date are included in the response |
+| toReleaseDate   | date   | Books that were released before, or on, the given date are included in the response |
+
+
+### Get specific book
+
+#### Request
+```
+$ curl "https://www.anapioficeandfire.com/api/books/1"
+```
+
+#### Response
+```json
+{
+    "authors": [
+        "George R. R. Martin"
+    ],
+    "characters": [
+        "https://www.anapioficeandfire.com/api/characters/2"
+    ],
+    "country": "United States",
+    "isbn": "978-0553103540",
+    "mediaType": "Hardcover",
+    "name": "A Game of Thrones",
+    "numberOfPages": 694,
+    "povCharacters": [
+        "https://www.anapioficeandfire.com/api/characters/148"
+    ],
+    "publisher": "Bantam Books",
+    "released": "1996-08-01T00:00:00",
+    "url": "https://www.anapioficeandfire.com/api/books/1"
+}
+```
+
 ## Characters
 
 
