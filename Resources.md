@@ -31,13 +31,57 @@ $ curl "https://www.anapioficeandfire.com/api"
 | characters    | array of strings | An array of Character resource URLs that has been in this book. |
 | povCharacters | array of strings | An array of Character resource URLs that has had a POV-chapter in this book. |
 
+### List all books
 
+#### Request
+```
+$ curl "https://www.anapioficeandfire.com/api/books"
+```
 
+#### Response
+```json
+[
+    {
+        "authors": [
+            "George R. R. Martin"
+        ],
+        "characters": [
+            "https://www.anapioficeandfire.com/api/characters/2"
+        ],
+        "country": "United States",
+        "isbn": "978-0553103540",
+        "mediaType": "Hardcover",
+        "name": "A Game of Thrones",
+        "numberOfPages": 694,
+        "povCharacters": [
+            "https://www.anapioficeandfire.com/api/characters/148"
+        ],
+        "publisher": "Bantam Books",
+        "released": "1996-08-01T00:00:00",
+        "url": "https://www.anapioficeandfire.com/api/books/1"
+    },
+    {
+        "authors": [
+            "George R. R. Martin"
+        ],
+        "characters": [
+            "https://www.anapioficeandfire.com/api/characters/2"
+        ],
+        "country": "United States",
+        "isbn": "978-0553108033",
+        "mediaType": "Hardcover",
+        "name": "A Clash of Kings",
+        "numberOfPages": 768,
+        "povCharacters": [
+            "https://www.anapioficeandfire.com/api/characters/148"
+        ],
+        "publisher": "Bantam Books",
+        "released": "1999-02-02T00:00:00",
+        "url": "https://www.anapioficeandfire.com/api/books/2"
+    }
+]
+```
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 ## Characters
 
 
