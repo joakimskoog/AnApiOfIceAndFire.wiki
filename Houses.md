@@ -29,7 +29,7 @@ $ curl "https://www.anapioficeandfire.com/api/houses"
 ```
 
 ### Response
-```
+```json
 [
     {
         "ancestralWeapons": [],
@@ -73,3 +73,16 @@ $ curl "https://www.anapioficeandfire.com/api/houses"
     }
 ]
 ```
+
+## Filtering houses
+You can also include filter parameters in your request to the characters endpoint by including parameters in the query string.
+| Parameter           | Type    | Result  |
+| ------------------- | ------- | ------- |
+| name                | string  | Houses with the given name are included in the response |
+| region              | string  | Houses that belong in the given region are included in the response. |
+| words               | string  | Houses that has the given words are included in the response. |
+| hasWords            | boolean | Houses that have words (or not) are included in the response. |
+| hasTitles           | boolean | Houses that have titles (or not) are included in the response. |
+| hasSeats            | boolean | Houses that have seats (or not) are included in the response. |
+| hasDiedOut          | boolean | Houses that are extinct are included in the response. |
+| hasAncestralWeapons | boolean | Houses that have ancestral weapons (or not) are included in the response. |
