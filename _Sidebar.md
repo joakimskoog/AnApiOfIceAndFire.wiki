@@ -11,6 +11,7 @@
 ## Resources
 - [[Root]]
 - [[Books]]
+- [[Characters]]
 
 ## Libraries
 - [[Libraries]]
