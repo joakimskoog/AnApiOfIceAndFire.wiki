@@ -4,11 +4,11 @@
 1. [[Authentication]]
 1. [[Pagination]]
 1. [[Rate-limiting]]
+1. [[Caching]]
+1. [[Versioning]]
 
 
 ## Resources
-1. [[Frequently Asked Questions]]
-
 
 ## Libraries
 [[Libraries]]
