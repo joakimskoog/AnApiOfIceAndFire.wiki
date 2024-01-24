@@ -86,3 +86,44 @@ You can also include filter parameters in your request to the characters endpoin
 | hasSeats            | boolean | Houses that have seats (or not) are included in the response. |
 | hasDiedOut          | boolean | Houses that are extinct are included in the response. |
 | hasAncestralWeapons | boolean | Houses that have ancestral weapons (or not) are included in the response. |
+
+
+## Get specific house
+
+### Request
+```
+$ curl "https://www.anapioficeandfire.com/api/houses/10"
+```
+
+### Response
+```json
+{
+    "ancestralWeapons": [],
+    "cadetBranches": [],
+    "coatOfArms": "A field of silver mockingbirds, on a green field",
+    "currentLord": "https://www.anapioficeandfire.com/api/characters/823",
+    "diedOut": "",
+    "founded": "299 AC",
+    "founder": "https://www.anapioficeandfire.com/api/characters/823",
+    "heir": "",
+    "name": "House Baelish of Harrenhal",
+    "overlord": "https://www.anapioficeandfire.com/api/houses/16",
+    "region": "The Riverlands",
+    "seats": [
+        "Harrenhal"
+    ],
+    "swornMembers": [
+        "https://www.anapioficeandfire.com/api/characters/651",
+        "https://www.anapioficeandfire.com/api/characters/804",
+        "https://www.anapioficeandfire.com/api/characters/823",
+        "https://www.anapioficeandfire.com/api/characters/957",
+        "https://www.anapioficeandfire.com/api/characters/970"
+    ],
+    "titles": [
+        "Lord Paramount of the Trident",
+        "Lord of Harrenhal"
+    ],
+    "url": "https://www.anapioficeandfire.com/api/houses/10",
+    "words": ""
+}
+```
