@@ -10,6 +10,7 @@
 
 ## Resources
 - [[Root]]
+- [[Books]]
 
 ## Libraries
 [[Libraries]]
