@@ -12,6 +12,7 @@
 - [[Root]]
 - [[Books]]
 - [[Characters]]
+- [[Houses]]
 
 ## Libraries
 - [[Libraries]]
