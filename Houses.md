@@ -18,3 +18,58 @@ A House is a house branch within the Ice And Fire universe.
 | ancestralWeapons | array of strings | An array of names of the noteworthy weapons that this house owns. |
 | cadetBranches    | array of strings | An array of House resource URLs that was founded from this house. |
 | swornMembers     | array of strings | An array of Character resource URLs that are sworn to this house. |
+
+
+## List all houses
+
+
+### Request
+```
+$ curl "https://www.anapioficeandfire.com/api/houses"
+```
+
+### Response
+```
+[
+    {
+        "ancestralWeapons": [],
+        "cadetBranches": [],
+        "coatOfArms": "A golden wreath, on a blue field with a gold border",
+        "currentLord": "",
+        "diedOut": "",
+        "founded": "",
+        "founder": "",
+        "heir": "",
+        "name": "House Algood",
+        "overlord": "https://www.anapioficeandfire.com/api/houses/229",
+        "region": "The Westerlands",
+        "seats": [],
+        "swornMembers": [],
+        "titles": [],
+        "url": "https://www.anapioficeandfire.com/api/houses/1",
+        "words": ""
+    },
+    {
+        "ancestralWeapons": [],
+        "cadetBranches": [],
+        "coatOfArms": "Gyronny Gules and Sable, a hand couped Or",
+        "currentLord": "https://www.anapioficeandfire.com/api/characters/298",
+        "diedOut": "",
+        "founded": "",
+        "founder": "",
+        "heir": "https://www.anapioficeandfire.com/api/characters/1922",
+        "name": "House Allyrion of Godsgrace",
+        "overlord": "https://www.anapioficeandfire.com/api/houses/285",
+        "region": "Dorne",
+        "seats": [
+            "Godsgrace"
+        ],
+        "swornMembers": [
+            "https://www.anapioficeandfire.com/api/characters/1301"
+        ],
+        "titles": [],
+        "url": "https://www.anapioficeandfire.com/api/houses/2",
+        "words": "No Foe May Pass"
+    }
+]
+```
