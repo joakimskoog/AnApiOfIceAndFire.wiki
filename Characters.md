@@ -28,7 +28,7 @@ $ curl "https://www.anapioficeandfire.com/api/characters"
 ```
 
 ### Response
-```
+```json
 [
     {
         "aliases": [
@@ -106,7 +106,7 @@ $ curl "https://www.anapioficeandfire.com/api/characters/823"
 ```
 
 ### Response
-```
+```json
 {
     "aliases": [
         "Littlefinger"
