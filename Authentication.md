@@ -1,0 +1,1 @@
+An API of Ice And Fire is an open API. This means that no authentication is required to query the API for data. Since no authentication is required, there is only support for GET requests.
