@@ -22,6 +22,8 @@ There exists helper libraries that will help you consume An API of Ice And Fire 
 ## Ruby
 - [game_of_thrones_api](https://github.com/jzntam/game_of_thrones_api) by [Jason Tam](https://github.com/jzntam)
 
+## Rust
+- [asoiaf-rs](https://github.com/Yag000/asoiaf-rs) by [Yago Iglesias Vázquez](https://github.com/Yag000)
 
 ## Swift
 - [IceAndFireKit](https://github.com/murphb52/IceAndFireKit) by [Brian Murphy](https://github.com/murphb52)
